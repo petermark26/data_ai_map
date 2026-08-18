@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practical six-to-nine-month Data Analyst and AI Automation career roadmap for an executive assistant in Kenya.">
+  <title>Data + AI Automation Career Roadmap</title>
+  <style>
+    :root {
+      --ink: #10263f;
+      --muted: #5f7183;
+      --paper: #ffffff;
+      --mist: #f3f7f8;
+      --line: #dbe5e7;
+      --teal: #087f78;
+      --teal-dark: #075e59;
+      --blue: #315caa;
+      --blue-dark: #23437d;
+      --gold: #d7922e;
+      --shadow: 0 16px 40px rgba(16, 38, 63, .10);
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 10% 0%, rgba(8,127,120,.10), transparent 27rem),
+        radial-gradient(circle at 95% 8%, rgba(49,92,170,.10), transparent 24rem),
+        var(--mist);
+      font: 16px/1.62 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    a { color: inherit; }
+    button { font: inherit; }
+    .shell { width: min(1180px, calc(100% - 36px)); margin: 0 auto; }
+
+    .hero {
+      padding: 72px 0 34px;
+      position: relative;
+      overflow: hidden;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      color: var(--teal-dark);
+      font-size: .79rem;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 28px; height: 3px; background: var(--gold); border-radius: 8px; }
+    h1 {
+      max-width: 820px;
+      margin: 0;
+      font-size: clamp(2.45rem, 7vw, 5.6rem);
+      line-height: .98;
+      letter-spacing: -.055em;
+    }
+    .hero p {
+      max-width: 760px;
+      margin: 25px 0 0;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2vw, 1.28rem);
+    }
+    .positioning {
+      max-width: 940px;
+      margin-top: 34px;
+      padding: 22px 24px;
+      background: rgba(255,255,255,.82);
+      border: 1px solid var(--line);
+      border-left: 6px solid var(--gold);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      font-weight: 750;
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      padding: 12px 0;
+      background: rgba(243,247,248,.88);
+      border-bottom: 1px solid rgba(219,229,231,.9);
+      backdrop-filter: blur(14px);
+    }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .nav-btn, .print-btn {
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 11px 17px;
+      cursor: pointer;
+      font-weight: 800;
+      transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+    }
+    .nav-btn:hover, .print-btn:hover { transform: translateY(-1px); box-shadow: 0 8px 22px rgba(16,38,63,.09); }
+    .nav-btn[aria-selected="true"] { color: white; border-color: transparent; background: var(--ink); }
+    .nav-btn.data[aria-selected="true"] { background: var(--blue); }
+    .nav-btn.ai[aria-selected="true"] { background: var(--teal); }
+    .print-btn { margin-left: auto; color: var(--muted); }
+
+    main { padding: 34px 0 72px; }
+    .panel[hidden] { display: none; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin: 12px 0 24px; }
+    .section-head h2 { margin: 0; font-size: clamp(1.9rem, 4vw, 3.1rem); letter-spacing: -.035em; line-height: 1.05; }
+    .section-head p { max-width: 550px; margin: 0; color: var(--muted); }
+
+    .grid { display: grid; gap: 18px; }
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 25px;
+      box-shadow: 0 7px 26px rgba(16,38,63,.055);
+    }
+    .card h3 { margin: 0 0 10px; font-size: 1.18rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .metric { font-size: 2.25rem; line-height: 1; font-weight: 850; letter-spacing: -.04em; margin-bottom: 10px; }
+    .metric.teal { color: var(--teal); }
+    .metric.blue { color: var(--blue); }
+
+    .callout {
+      margin: 22px 0;
+      padding: 24px;
+      border-radius: var(--radius);
+      color: white;
+      background: linear-gradient(125deg, var(--ink), #173b5f);
+      box-shadow: var(--shadow);
+    }
+    .callout.ai { background: linear-gradient(125deg, var(--teal-dark), var(--teal)); }
+    .callout.data { background: linear-gradient(125deg, var(--blue-dark), var(--blue)); }
+    .callout h3 { margin: 0 0 7px; font-size: 1.35rem; }
+    .callout p { margin: 0; color: rgba(255,255,255,.82); }
+
+    .timeline { display: grid; gap: 15px; }
+    .phase {
+      display: grid;
+      grid-template-columns: 112px 1fr;
+      gap: 20px;
+      padding: 22px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+    }
+    .phase-tag {
+      align-self: start;
+      padding: 7px 10px;
+      border-radius: 10px;
+      color: white;
+      text-align: center;
+      font-size: .78rem;
+      font-weight: 850;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      background: var(--ink);
+    }
+    .data-map .phase-tag { background: var(--blue); }
+    .ai-map .phase-tag { background: var(--teal); }
+    .phase h3 { margin: 0 0 6px; }
+    .phase p { margin: 0 0 9px; color: var(--muted); }
+    .phase ul { margin: 0; padding-left: 20px; }
+    .deliverable { margin-top: 11px; font-weight: 780; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); }
+    table { width: 100%; border-collapse: collapse; min-width: 650px; }
+    th, td { padding: 15px 17px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { color: var(--muted); background: #f8fafb; font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; }
+    tr:last-child td { border-bottom: 0; }
+
+    .stack-list { margin: 0; padding-left: 20px; }
+    .stack-list li + li { margin-top: 7px; }
+    .resource-list a { color: var(--blue-dark); font-weight: 750; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .resource-list li + li { margin-top: 8px; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 15px; }
+    .pill { padding: 7px 11px; border-radius: 999px; background: #edf3f4; font-size: .82rem; font-weight: 750; color: var(--muted); }
+
+    .footer {
+      padding: 30px 0 50px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      font-size: .9rem;
+    }
+
+    @media (max-width: 820px) {
+      .hero { padding-top: 52px; }
+      .grid.two, .grid.three { grid-template-columns: 1fr; }
+      .section-head { align-items: start; flex-direction: column; }
+      .phase { grid-template-columns: 1fr; gap: 12px; }
+      .phase-tag { width: fit-content; }
+      .print-btn { margin-left: 0; }
+    }
+
+    @media print {
+      body { background: white; font-size: 11pt; }
+      .nav-wrap, .print-btn { display: none !important; }
+      .shell { width: 100%; }
+      .hero { padding: 20px 0; }
+      h1 { font-size: 32pt; }
+      .panel[hidden] { display: block; }
+      .panel { break-before: page; }
+      .panel#overview { break-before: auto; }
+      .card, .phase, .callout { box-shadow: none; break-inside: avoid; }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="shell">
+      <div class="eyebrow">6–9 month career build · Kenya · 2026–2027</div>
+      <h1>Data intelligence meets AI automation.</h1>
+      <p>A practical learning and portfolio plan for turning executive-assistance, customer-operations and technical experience into measurable business value.</p>
+      <div class="positioning">Target positioning: Operations, Business Intelligence &amp; AI Automation Specialist for service-based businesses.</div>
+    </div>
+  </header>
+
+  <div class="nav-wrap">
+    <nav class="shell nav" aria-label="Roadmap navigation" role="tablist">
+      <button class="nav-btn" id="overview-tab" role="tab" aria-selected="true" aria-controls="overview" data-target="overview">Overview</button>
+      <button class="nav-btn data" id="data-tab" role="tab" aria-selected="false" aria-controls="data-map" data-target="data-map">Data Analyst Map</button>
+      <button class="nav-btn ai" id="ai-tab" role="tab" aria-selected="false" aria-controls="ai-map" data-target="ai-map">AI Automation Map</button>
+      <button class="print-btn" type="button" onclick="window.print()">Print / Save PDF</button>
+    </nav>
+  </div>
+
+  <main class="shell">
+    <section class="panel" id="overview" role="tabpanel" aria-labelledby="overview-tab">
+      <div class="section-head">
+        <div><div class="eyebrow">Combined direction</div><h2>One profile, two reinforcing skills</h2></div>
+        <p>Data analysis explains what is happening. Automation turns the insight into a repeatable operating system.</p>
+      </div>
+
+      <div class="grid three">
+        <article class="card"><div class="metric blue">7 hrs</div><h3>Data &amp; BI</h3><p>Excel, SQL, Power BI, statistics and Python every week.</p></article>
+        <article class="card"><div class="metric teal">5 hrs</div><h3>AI automation</h3><p>Process design, Power Automate, n8n, APIs, AI and evaluation.</p></article>
+        <article class="card"><div class="metric">3 hrs</div><h3>Proof &amp; market</h3><p>Integrated portfolio work, documentation, publishing and outreach.</p></article>
+      </div>
+
+      <div class="callout">
+        <h3>The integrated capstone</h3>
+        <p>Collect weekly operational data → validate and clean it → refresh a Power BI dashboard → use AI to draft a grounded executive summary → require human review → distribute and log the approved report.</p>
+      </div>
+
+      <div class="grid two">
+        <article class="card">
+          <h3>Weekly rhythm</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Day</th><th>Focus</th></tr></thead>
+              <tbody>
+                <tr><td>Monday</td><td>Excel or SQL</td></tr>
+                <tr><td>Tuesday</td><td>Power BI and business metrics</td></tr>
+                <tr><td>Wednesday</td><td>Power Automate or n8n</td></tr>
+                <tr><td>Thursday</td><td>AI fundamentals and workflow building</td></tr>
+                <tr><td>Friday</td><td>Integrated project, documentation and market work</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Target job titles</h3>
+          <div class="pill-row">
+            <span class="pill">Data Analyst</span><span class="pill">BI Analyst</span><span class="pill">Reporting Analyst</span><span class="pill">Operations Analyst</span><span class="pill">MIS Analyst</span><span class="pill">Workforce Analyst</span><span class="pill">Automation Analyst</span><span class="pill">Power Platform Analyst</span><span class="pill">RevOps Analyst</span>
+          </div>
+          <p style="margin-top:18px">Begin applying during Month 4. Lead with your domain knowledge in executive operations, customer service, performance and learning—not with “career changer.”</p>
+        </article>
+      </div>
+
+      <div class="section-head" style="margin-top:38px">
+        <div><div class="eyebrow">Portfolio standard</div><h2>Evidence over certificates</h2></div>
+      </div>
+      <div class="grid three">
+        <article class="card"><h3>1 · BPO performance</h3><p>Excel + SQL + Power BI dashboard with operational KPIs and management recommendations.</p></article>
+        <article class="card"><h3>2 · Kenya intelligence</h3><p>Public-data analysis with statistics, visualisation, limitations and a two-page executive brief.</p></article>
+        <article class="card"><h3>3 · Automated operations</h3><p>Vendor, inbox or reporting workflow with validation, approvals, logs and measured time savings.</p></article>
+      </div>
+    </section>
+
+    <section class="panel data-map" id="data-map" role="tabpanel" aria-labelledby="data-tab" hidden>
+      <div class="section-head">
+        <div><div class="eyebrow">Data Analyst Map</div><h2>From foundations to employable analysis</h2></div>
+        <p>Prioritize tools used to answer real business questions, then document decisions and recommendations.</p>
+      </div>
+      <div class="callout data"><h3>Skill order</h3><p>Advanced Excel → SQL → Power BI &amp; DAX → practical statistics → Python → portfolio → data engineering or data science specialization.</p></div>
+
+      <div class="timeline">
+        <article class="phase"><div class="phase-tag">Month 1</div><div><h3>Excel, Power Query and KPI thinking</h3><p>Tables, lookups, conditional formulas, PivotTables, validation, data cleaning and descriptive statistics.</p><ul><li>Translate business problems into measurable questions.</li><li>Define KPIs before designing charts.</li><li>Use Power Query for repeatable cleaning.</li></ul><div class="deliverable">Output: customer-service or BPO performance workbook.</div></div></article>
+        <article class="phase"><div class="phase-tag">Month 2</div><div><h3>SQL</h3><p>Filtering, aggregation, joins, CASE, CTEs, dates, window functions and data-quality checks.</p><ul><li>Create a small operations or vendor database.</li><li>Answer 15–20 management questions in SQL.</li><li>Publish queries and explanations.</li></ul><div class="deliverable">Output: SQL analysis repository with recommendations.</div></div></article>
+        <article class="phase"><div class="phase-tag">Month 3</div><div><h3>Power BI and data modelling</h3><p>Power Query, star schemas, relationships, measures, DAX, time intelligence, interactions and dashboard design.</p><ul><li>Answer what happened, why and what requires action.</li><li>Use measures rather than decorative visuals.</li><li>Design for management decisions.</li></ul><div class="deliverable">Output: interactive operations dashboard.</div></div></article>
+        <article class="phase"><div class="phase-tag">Month 4</div><div><h3>Statistics and Kenya business intelligence</h3><p>Sampling, distributions, confidence intervals, hypothesis testing, A/B tests, correlation and simple regression.</p><ul><li>Use a Kenya public dataset.</li><li>Explain uncertainty and limitations.</li><li>Write a concise executive brief.</li></ul><div class="deliverable">Output: Kenya-focused insight report and dashboard.</div></div></article>
+        <article class="phase"><div class="phase-tag">Month 5</div><div><h3>Python for analysis</h3><p>Jupyter, pandas, NumPy, matplotlib, seaborn, cleaning, reshaping, exploratory analysis and reusable functions.</p><ul><li>Reproduce part of an earlier analysis in Python.</li><li>Keep notebooks readable and decision-oriented.</li><li>Delay machine learning until the foundations are solid.</li></ul><div class="deliverable">Output: clean, reproducible analytical notebook.</div></div></article>
+        <article class="phase"><div class="phase-tag">Month 6</div><div><h3>Portfolio and market entry</h3><p>Polish three case studies; record short demos; improve LinkedIn, GitHub and service offers; begin targeted applications.</p><ul><li>Include the problem, data, methods, findings, recommendations and limitations.</li><li>Offer bounded services such as dashboard building or reporting automation.</li><li>Apply to analyst, reporting, MIS, workforce and operations roles.</li></ul><div class="deliverable">Output: three finished case studies and active applications.</div></div></article>
+      </div>
+
+      <div class="grid two" style="margin-top:24px">
+        <article class="card"><h3>Months 7–9: Data engineering option</h3><ul class="stack-list"><li>Advanced SQL and PostgreSQL</li><li>Warehouses and ETL/ELT</li><li>APIs, Git and Docker basics</li><li>dbt and orchestration concepts</li><li>Cloud fundamentals</li></ul></article>
+        <article class="card"><h3>Months 7–9: Data science option</h3><ul class="stack-list"><li>Probability and stronger statistics</li><li>Regression and classification</li><li>Feature engineering</li><li>Model evaluation and scikit-learn</li><li>Experimental design and uncertainty</li></ul></article>
+      </div>
+
+      <article class="card resource-list" style="margin-top:24px"><h3>Core resources</h3><ul class="stack-list"><li><a href="https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/" target="_blank" rel="noreferrer">Microsoft data analytics learning path</a></li><li><a href="https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/" target="_blank" rel="noreferrer">PL-300: Power BI Data Analyst</a></li><li><a href="https://data.knbs.or.ke/" target="_blank" rel="noreferrer">KNBS DataBrowser</a></li><li><a href="https://www.coursera.org/professional-certificates/google-advanced-data-analytics" target="_blank" rel="noreferrer">Google Advanced Data Analytics — save for Months 7–9</a></li><li><a href="https://moringaschool.com/courses/data-analytics-with-powerbi-excel/" target="_blank" rel="noreferrer">Moringa: Excel, SQL and Power BI programme</a></li></ul></article>
+    </section>
+
+    <section class="panel ai-map" id="ai-map" role="tabpanel" aria-labelledby="ai-tab" hidden>
+      <div class="section-head">
+        <div><div class="eyebrow">AI Automation Map</div><h2>Build dependable systems, not demos</h2></div>
+        <p>Use deterministic workflows for rules, AI for unstructured information, and human approval for consequential actions.</p>
+      </div>
+
+      <div class="grid three">
+        <article class="card"><div class="metric">01</div><h3>Traditional automation</h3><p>Predictable triggers, rules and actions—filing, reminders and tracker updates.</p></article>
+        <article class="card"><div class="metric teal">02</div><h3>AI-enabled workflow</h3><p>AI extracts, classifies or summarizes inside controlled business logic.</p></article>
+        <article class="card"><div class="metric">03</div><h3>Agentic system</h3><p>AI selects tools or steps dynamically, with strict limits, evaluations and approval.</p></article>
+      </div>
+
+      <div class="callout ai"><h3>Recommended platform order</h3><p>Start with Microsoft Power Automate for Outlook, Calendar, Excel, SharePoint and approvals. Add n8n for APIs, webhooks, JSON, databases and flexible AI workflows. Do not learn four platforms at once.</p></div>
+
+      <div class="timeline">
+        <article class="phase"><div class="phase-tag">Month 1</div><div><h3>Process design and basic flows</h3><p>Process mapping, triggers, actions, conditions, loops, variables, schedules, connectors, retries, logging and approvals.</p><ul><li>Score tasks by frequency, time, standardization, risk and value.</li><li>Begin with high-frequency, low-risk work.</li><li>Build attachment filing, reminders and vendor-intake flows.</li></ul><div class="deliverable">Output: three documented non-AI workflows.</div></div></article>
+        <article class="phase"><div class="phase-tag">Month 2</div><div><h3>AI fundamentals and structured output</h3><p>LLMs, tokens, context, prompting, hallucination, embeddings, retrieval, tool use, privacy and prompt injection.</p><ul><li>Define categories and rules precisely.</li><li>Request JSON instead of uncontrolled prose.</li><li>Separate extracted facts from interpretation.</li></ul><div class="deliverable">Output: synthetic email classifier, action extractor and vendor parser.</div></div></article>
+        <article class="phase"><div class="phase-tag">Month 3</div><div><h3>APIs, webhooks and data movement</h3><p>HTTP methods, JSON, headers, authentication concepts, pagination, rate limits, error codes and spreadsheet/database operations.</p><ul><li>Receive a form or webhook.</li><li>Validate fields before calling AI.</li><li>Request approval, act and log the result.</li></ul><div class="deliverable">Output: vendor-intake and evaluation workflow.</div></div></article>
+        <article class="phase"><div class="phase-tag">Month 4</div><div><h3>EA-specific AI systems</h3><p>Inbox intelligence, meeting-request intake, calendar-option preparation and meeting briefs.</p><ul><li>Never auto-delete or auto-send during early deployment.</li><li>Link every summary to its source.</li><li>Require approval before creating, moving or cancelling meetings.</li></ul><div class="deliverable">Output: one end-to-end EA assistant with human control.</div></div></article>
+        <article class="phase"><div class="phase-tag">Month 5</div><div><h3>Agents, retrieval and evaluation</h3><p>Tool permissions, workflow state, knowledge retrieval, step and spending limits, test datasets, monitoring and versioning.</p><ul><li>Test on 30–50 fixed examples.</li><li>Measure extraction accuracy and correction rate.</li><li>Design a human fallback for uncertain cases.</li></ul><div class="deliverable">Output: evaluated knowledge or operations assistant.</div></div></article>
+        <article class="phase"><div class="phase-tag">Month 6</div><div><h3>Portfolio and commercial delivery</h3><p>Package inbox, vendor and reporting workflows as case studies with process maps, demos and risk controls.</p><ul><li>Measure real time saved and failure rates.</li><li>Show approval points and manual fallbacks.</li><li>Sell outcomes, not “AI agents.”</li></ul><div class="deliverable">Output: three automation case studies and clear service offers.</div></div></article>
+      </div>
+
+      <div class="grid two" style="margin-top:24px">
+        <article class="card"><h3>EA project ladder</h3><ol class="stack-list"><li>Attachment filing and naming</li><li>Recurring reminder workflow</li><li>Meeting-request intake</li><li>Vendor renewal tracker</li><li>Daily inbox summary</li><li>Meeting-preparation brief</li><li>Quotation extraction</li><li>Lead qualification and routing</li><li>Automated KPI report</li><li>Internal knowledge assistant</li></ol></article>
+        <article class="card"><h3>Non-negotiable controls</h3><ul class="stack-list"><li>Permission before connecting company systems</li><li>Test or anonymized data during development</li><li>Human approval for external communication and calendar changes</li><li>Credentials stored securely, never inside prompts</li><li>Audit logs and manual fallback</li><li>Maximum runs, steps and spend</li><li>Regular evaluation against fixed examples</li></ul></article>
+      </div>
+
+      <article class="card resource-list" style="margin-top:24px"><h3>Core resources and optional certification</h3><ul class="stack-list"><li><a href="https://learn.microsoft.com/en-us/training/powerplatform/power-automate" target="_blank" rel="noreferrer">Microsoft Power Automate learning portal</a></li><li><a href="https://learn.microsoft.com/en-us/training/paths/automate-business-processes-power-automate/" target="_blank" rel="noreferrer">Power Automate + AI learning path</a></li><li><a href="https://learn.microsoft.com/en-us/training/paths/implement-ai-models-microsoft-power-platform-ai-builder/" target="_blank" rel="noreferrer">Microsoft AI Builder learning path</a></li><li><a href="https://learn.n8n.io/" target="_blank" rel="noreferrer">n8n learning platform</a></li><li><a href="https://docs.n8n.io/advanced-ai/evaluations/overview/" target="_blank" rel="noreferrer">n8n AI workflow evaluations</a></li><li><a href="https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/" target="_blank" rel="noreferrer">PL-900: Power Platform Fundamentals</a></li></ul></article>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="shell">Roadmap prepared August 2026. Review course dates, pricing and certification requirements before enrolling. Use workplace data and system connections only with authorization.</div></footer>
+
+  <script>
+    const tabs = [...document.querySelectorAll('.nav-btn[data-target]')];
+    const panels = [...document.querySelectorAll('.panel')];
+
+    function openPanel(targetId, updateHash = true) {
+      tabs.forEach(tab => {
+        const active = tab.dataset.target === targetId;
+        tab.setAttribute('aria-selected', String(active));
+        tab.tabIndex = active ? 0 : -1;
+      });
+      panels.forEach(panel => { panel.hidden = panel.id !== targetId; });
+      if (updateHash) history.replaceState(null, '', '#' + targetId);
+      window.scrollTo({ top: document.querySelector('.nav-wrap').offsetTop, behavior: 'smooth' });
+    }
+
+    tabs.forEach(tab => tab.addEventListener('click', () => openPanel(tab.dataset.target)));
+    document.querySelector('[role="tablist"]').addEventListener('keydown', event => {
+      const current = tabs.indexOf(document.activeElement);
+      if (current < 0 || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+      event.preventDefault();
+      const direction = event.key === 'ArrowRight' ? 1 : -1;
+      const next = tabs[(current + direction + tabs.length) % tabs.length];
+      next.focus();
+      openPanel(next.dataset.target);
+    });
+
+    const initial = location.hash.slice(1);
+    if (panels.some(panel => panel.id === initial)) openPanel(initial, false);
+  </script>
+</body>
+</html>
